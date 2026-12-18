@@ -18,7 +18,7 @@ public class HomeCont {
   public String msg() {
     StringBuffer sb = new StringBuffer();
     sb.append("<h2>Git 테스트중...</h2>");
-    sb.append("<h3>1차 수정</h3>");
+    sb.append("<h3>홍주현</h3>");
     
     return sb.toString();
   }

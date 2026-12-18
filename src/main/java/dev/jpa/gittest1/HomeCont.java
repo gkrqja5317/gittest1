@@ -16,8 +16,11 @@ public class HomeCont {
   @GetMapping(value={"/"})
   @ResponseBody  // 출력 내용이 html 파일의 내용임으로 브러우저가 바로 출력함.
   public String msg() {
-   
-    return "<h2>Git 테스트중...</h2>";
+    StringBuffer sb = new StringBuffer();
+    sb.append("<h2>Git 테스트중...</h2>");
+    sb.append("<h3>1차 수정</h3>");
+    
+    return sb.toString();
   }
 
 }
